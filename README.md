@@ -110,7 +110,7 @@ The proposed system integrates:
 - Control electronics and safety systems.
 - Data logging and telemetry.
 - Protective storage and return cassette.
-
+- 
 Machine learning may assist optical inspection and data analysis, while critical safety control remains deterministic.
 
 ## 💰 Business Model & Revenue Strategy
