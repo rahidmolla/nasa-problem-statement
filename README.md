@@ -123,7 +123,7 @@ Aetheris-Optix is designed around a phased commercial entry strategy.
 - Conduct a hosted orbital demonstration.
 - Return samples for independent testing.
 
-### Phase 2 – Specialty Fiber Production
+### Phase 2 – Specialty Fiber Production 
 - Produce verified specialty ZBLAN batches.
 - Target laser, sensing, spectroscopy, aerospace photonics, and research customers.
 - Establish customer-specific production.
