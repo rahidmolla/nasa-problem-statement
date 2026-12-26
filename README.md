@@ -11,7 +11,7 @@
 </p>
  
 ---
-
+ 
 ## 🌌 Overview
 
 **Aetheris-Optix™** is a proposed orbital manufacturing system designed to explore the production of high-performance ZBLAN optical fiber in a microgravity environment.
