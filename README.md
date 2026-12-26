@@ -28,7 +28,7 @@ Our objective is simple:
 
 ## 🔬 The Problem
 
-Traditional Earth-based ZBLAN fiber manufacturing faces several challenges:
+Traditional Earth-based ZBLAN fiber manufacturing faces several challenges: 
 
 - **Convection:** Temperature-driven fluid movement can destabilize the manufacturing process.
 - **Sedimentation:** Gravity can cause material components to settle during processing.
